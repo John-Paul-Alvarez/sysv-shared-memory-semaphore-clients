@@ -1,0 +1,16 @@
+# Compiled binaries
+client1
+client2
+client3
+*.o
+
+# Debug / generated files
+*.log
+core
+core.*
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
